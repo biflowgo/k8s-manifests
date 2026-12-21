@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend-deployment
+spec:
+  replicas: 2
+  template:
+    metadata:
+    spec:
+      containers:
+      - name: backend-container
+        image: starmaster1990/biflow-backend
+        ports:
+        - containerPort: 3000
