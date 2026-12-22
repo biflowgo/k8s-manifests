@@ -11,4 +11,8 @@ spec:
       - name: backend-container
         image: starmaster1990/biflow-backend
         ports:
-        - containerPort: 3000
+         - name: http
+           containerPort: 3000
+        envFrom:
+          - secretRef:
+              name: backend-secrets
